@@ -2,9 +2,9 @@
 
 # Riccardo Capanna
 
-Digital Marketing graduate (Digital Marketing BSc · 24ORE Business School) focused on **B2B Marketing & Event Operations, CRM Governance, AI Workflow Automation (n8n), and AI Search Visibility (GEO / AEO)**.
+Final-year Digital Marketing BSc student (24ORE Business School · graduating May 2027) focused on **Italian B2B Marketing & Event Operations, CRM Governance, AI Workflow Automation (n8n), and AI Search Visibility (GEO / AEO)**.
 
-My work focuses on the operational gaps between tools where B2B teams quietly lose attribution, deliverability, consent compliance, or lead handoff speed. I use **Excel** (macro-free) for event and attribution operations and **n8n** for workflow automation — fixed rules first, AI only where reading unstructured text adds value, and real public-data audits whenever available.
+Tools like n8n, HubSpot or DNS monitors are common; what sets these projects apart is the **Italian B2B operational logic** behind them — VAT/P.IVA matching across CRM and ERP orders, trade-show lead handoffs, and conflicting GDPR consents across disconnected files. Fixed rules run first (macro-free Excel or deterministic code), AI reads unstructured text only where fixed rules stop, and public-data audits run live whenever possible.
 
 ---
 
@@ -26,7 +26,7 @@ My work focuses on the operational gaps between tools where B2B teams quietly lo
 | Focus | Project | What it covers |
 | --- | --- | --- |
 | **AI search visibility (GEO / AEO)** | **[AI Visibility Audit](https://github.com/errer441122/ai-visibility-audit-geo)** · [live page](https://errer441122.github.io/ai-visibility-audit-geo/?lang=en) | Open, zero-dependency Python GEO toolkit: live RFC 9309 `robots.txt` & `/llms.txt` auditor (5-brand SaaS benchmark), Nginx/Cloudflare server-log parser for 18 AI crawlers, and multi-run + paraphrase visibility runner with auditable raw JSON outputs. |
-| **Retail RFM, cohorts & CLV** | **[Digital Campaign Performance](https://github.com/errer441122/digital-campaign-performance-dashboard)** · [interactive report](https://errer441122.github.io/digital-campaign-performance-dashboard/) | CRM retention, RFM segmentation, cohorts and historical CLV on 36,694 net UCI Online Retail II orders (5,864 customers; £472k same-day cancellations removed; DuckDB/pandas cross-checked, 17 tests). |
+| **Retail RFM, cohorts & CLV** | **[Digital Campaign Performance](https://github.com/errer441122/digital-campaign-performance-dashboard)** · [interactive report](https://errer441122.github.io/digital-campaign-performance-dashboard/) | Order-level CRM retention, RFM segmentation, cohorts and historical CLV on 36,694 net UCI Online Retail II orders (5,864 customers; £472k same-day cancellations removed; DuckDB/pandas cross-checked, 17 tests). *Legacy repo URL kept for CV links; no ad-campaign spend data.* |
 | **Customer experience drivers** | **[E-Commerce CX Analytics](https://github.com/errer441122/ecommerce-cx-analytics)** | Statistical driver analysis on 95,639 real Olist e-commerce reviews (Wilson CI, full `>= 400` state/category coverage, negation-aware lexicon, ridge logistic regression cross-checked with `statsmodels`, 10 tests). |
 
 > *Repository structure:* the 6 core B2B operations and automation projects are pinned below; the 3 GEO and real-data analytics repositories remain public in their own dedicated repos with cross-links.
