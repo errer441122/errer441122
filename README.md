@@ -2,31 +2,33 @@
 
 # Riccardo Capanna
 
-Digital Marketing student (24ORE Business School, graduating May 2027). I build small automations for **B2B marketing**: the jobs that get lost between marketing, sales, the technical office and the ERP.
+Digital Marketing student (24ORE Business School, graduating May 2027). I work on the jobs that get lost between marketing, sales and the ERP: trade shows, campaigns, emails, and what AI says about a brand.
 
-Four projects, all in the same setting: a company that makes machines and sells them at trade shows, on its website and by email.
-
-| When | Project | The question it answers |
+| When | Project | What it is for |
 | --- | --- | --- |
-| **After the trade show** | **[From the stand to the order](https://github.com/errer441122/eventi-b2b-agenda-e-follow-up)** · [try it](https://errer441122.github.io/eventi-b2b-agenda-e-follow-up/?lang=en) · Excel, phone | *Who do we call back tonight, and which orders came from companies that were really new?* At the stand, notes are taken on a phone, even offline, and the emails are ready that evening. Three Excel workbooks follow the contact to the ERP order. |
-| **A request comes in** | **[From “I'd like a quote” to a complete request](https://github.com/errer441122/ai-inbound-lead-router)** · [try it](https://errer441122.github.io/ai-inbound-lead-router/?lang=en) · n8n, HubSpot, AI | *What is missing before we can quote, and who should handle it?* AI copies the details, fixed rules find what is missing and prepare the reply. The request stays open until it is complete, and every morning shows who is waiting. |
+| **After a trade show** | **[Stand agenda and follow-up](https://github.com/errer441122/eventi-b2b-agenda-e-follow-up)** · Excel | *The shift changed: who do I tell? And after the show, who calls whom?* Two Excel workbooks: one moves visits to the first free slot, the other splits contacts between sales, materials to send and cases to check. |
+| **At quarter end** | **[From campaign to order](https://github.com/errer441122/b2b-campaign-erp-reconciliation)** · [try it](https://errer441122.github.io/b2b-campaign-erp-reconciliation/?lang=en) · Excel | *Which orders really came from campaigns?* It matches leads, CRM and ERP orders with 8 fixed rules. Doubtful cases go to a named person. |
 | **Before sending an email** | **[Before you press Send](https://github.com/errer441122/sender-domain-health)** · [try it](https://errer441122.github.io/sender-domain-health/?lang=en) · n8n | *Do the email, the landing page, the campaign name and the domain agree?* You send the test email to a mailbox: it opens every link, compares the languages and replies with what to fix. |
-| **When buyers ask AI** | **[What AI says about our machines](https://github.com/errer441122/ai-visibility-audit-geo)** · [try it](https://errer441122.github.io/ai-visibility-audit-geo/?lang=en) · n8n, AI | *Are the numbers right, and where do the others come from?* It compares the answer with the data sheet, says who can get it corrected and checks again the month after. |
+| **When buyers ask AI** | **[AI Visibility Audit](https://github.com/errer441122/ai-visibility-audit-geo)** · [try it](https://errer441122.github.io/ai-visibility-audit-geo/?lang=en) · Python | *Can AI read the site? Which brands does it name, and which sites does it cite?* It checks what bots are allowed to read, finds them in the server logs and repeats each question, because one answer is not enough. |
+| **When a customer stops buying** | **[Klaviyo Lifecycle Lab](https://github.com/errer441122/klaviyo-lifecycle-lab)** · [try it](https://errer441122.github.io/klaviyo-lifecycle-lab/?lang=en) · Klaviyo, Shopify | Three email flows really sent to one test subscriber, and three tools for a shop's own files: email check, customer stages, time to the second order. |
+
+**Analysis on public data**
+
+- **[Who buys again, and when](https://github.com/errer441122/digital-campaign-performance-dashboard)** · [page](https://errer441122.github.io/digital-campaign-performance-dashboard/): 36,694 real orders from a UK shop: half of those who come back do so within 71 days.
+- **[What makes a customer unhappy](https://github.com/errer441122/ecommerce-cx-analytics)**: 95,639 real reviews: 82.7% of customers served on time are satisfied, 26.7% of those served late.
 
 ## What I measured
 
-- **40 messages the AI had never seen:** all 40 went to the right office. 111 of 124 details were read correctly; 4 were made up, and the rules threw them away.
-- **20 customer replies, also never seen before:** 39 of 44 details were read correctly, 1 was wrong.
 - **33 real Italian B2B websites:** 29 redirect visitors, and 6 of those lose the campaign name on the way.
-- **11 real packaging machines:** for 4 of them the AI gives only the data sheet's numbers. For 5 it quotes used-machine dealers.
+- **16 real AI answers, with web search required:** 107 citations from 62 sites. The tracked brand appears in 7 of the 14 answers whose question did not name it.
 
 ## What is real and what is not
 
-The websites, the machines and the AI answers are real. I removed their names. The customers, messages and orders are invented. No company uses these projects yet. The n8n workflows run in a real n8n with a fake HubSpot, a fake AI service and a fake mailbox.
+The websites, the AI answers, and the orders and reviews in the analyses are real. The contacts, leads and orders in the Excel workbooks are invented, and every page says so. No company uses these projects yet.
 
 ## How I work
 
-1. **Fixed rules first.** AI only reads free text, and what it cannot find in the text is thrown away.
+1. **Fixed rules first.** AI only comes in where a rule is not enough.
 2. **A person decides.** Nothing goes to a customer by itself.
 3. **Limits are written down,** in every project.
 
