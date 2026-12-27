@@ -2,10 +2,11 @@
 
 # Riccardo Capanna
 
-Studente di Digital Marketing (24ORE Business School, laurea a maggio 2027). Lavoro sui compiti che si perdono tra marketing, commerciale e gestionale: fiere, campagne, clienti che comprano meno, e quello che l'AI dice di un marchio.
+Studente di Digital Marketing (24ORE Business School, laurea a maggio 2027). Lavoro sui compiti che si perdono tra marketing, commerciale e gestionale: richieste a metà, fiere, campagne, clienti che comprano meno, e quello che l'AI dice di un marchio.
 
 | Quando | Progetto | A cosa serve |
 | --- | --- | --- |
+| **Quando arriva una richiesta** | **[Richieste complete](https://github.com/errer441122/ai-inbound-lead-router)** · [provalo](https://errer441122.github.io/ai-inbound-lead-router/?lang=it) · n8n + HubSpot + AI | *Un cliente chiede un prezzo e non dice quanto, dove e per quando: chi glielo chiede?* L'AI copia i dati che ci sono, le regole scelgono l'ufficio e scrivono l'email che chiede gli altri. La invia un collega, e la richiesta resta aperta finché c'è tutto. |
 | **In fiera e dopo** | **[Agenda dello stand e follow-up](https://github.com/errer441122/eventi-b2b-agenda-e-follow-up)** · Excel + HubSpot | *Il turno è cambiato: chi avviso? E dopo la fiera, chi richiama chi, ed entro quando?* Due file Excel: uno trova il primo turno libero, anche per chi arriva senza appuntamento; l'altro divide i contatti tra commerciali, materiali da inviare e casi da controllare, e mostra chi non ha ancora richiamato. I casi a posto passano in HubSpot: contatto, consenso, attività con la scadenza ed email con i materiali. |
 | **A fine trimestre** | **[Dalla campagna all'ordine](https://github.com/errer441122/b2b-campaign-erp-reconciliation)** · [provalo](https://errer441122.github.io/b2b-campaign-erp-reconciliation/?lang=it) · Excel | *Quali ordini vengono davvero dalle campagne, e quanto è costato un cliente nuovo?* Mette insieme lead, CRM e gestionale con 8 regole fisse. I casi dubbi vanno a una persona con nome e cognome. |
 | **Quando un cliente compra meno** | **[Chi chiamare questa settimana](https://github.com/errer441122/digital-campaign-performance-dashboard)** · [provalo](https://errer441122.github.io/digital-campaign-performance-dashboard/call.html?lang=it) · browser | *Ordina ancora, ma meno: chi se ne accorge?* Dagli ordini del gestionale: chi chiamare per ogni commerciale, quanto manca, che cosa ha smesso di comprare. |
@@ -14,12 +15,12 @@ Studente di Digital Marketing (24ORE Business School, laurea a maggio 2027). Lav
 
 ## Cosa ho misurato
 
-- **[16 risposte vere dell'AI](https://github.com/errer441122/ai-visibility-audit-geo/tree/main/caso-notion), con ricerca web obbligatoria:** 107 citazioni da 62 siti. Il marchio seguito è nominato in 6 delle 14 risposte la cui domanda non lo nominava.
+- **[16 risposte vere dell'AI](https://github.com/errer441122/ai-visibility-audit-geo/tree/main/caso-notion), con ricerca web obbligatoria (`gpt-4o-mini` di OpenAI, 8 dicembre 2026):** 107 citazioni da 62 siti. Il marchio seguito è nominato in 6 delle 14 risposte la cui domanda non lo nominava.
 - **[36.694 ordini veri](https://github.com/errer441122/digital-campaign-performance-dashboard/blob/main/analysis/crm_slowing.md) di un venditore inglese, da dati pubblici:** il 43% dei soldi persi in un anno era di clienti che ordinavano ancora.
 
 ## Cosa è vero e cosa no
 
-Le risposte dell'AI, gli ordini delle analisi e le email di Klaviyo sono veri; il negozio che le ha mandate è di prova. È vera anche la prova su HubSpot, con un account gratuito: contatti inventati e due email inviate solo a me. Contatti, lead e ordini dei fogli Excel e delle aziende di esempio sono inventati, e lo dice ogni pagina. Nessuna azienda usa ancora questi progetti.
+Le risposte dell'AI, gli ordini delle analisi e le email di Klaviyo sono veri; il negozio che le ha mandate è di prova. È vera anche la prova su HubSpot, con un account gratuito: contatti inventati e due email inviate solo a me. I messaggi di Richieste complete sono inventati, ma li legge un modello AI vero. Contatti, lead e ordini dei fogli Excel e delle aziende di esempio sono inventati, e lo dice ogni pagina. Nessuna azienda usa ancora questi progetti.
 
 ## Come lavoro
 
