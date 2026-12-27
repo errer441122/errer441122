@@ -29,5 +29,3 @@ Le risposte dell'AI, gli ordini delle analisi e le email di Klaviyo sono veri; i
 3. **I limiti sono scritti,** in ogni progetto.
 
 Regole e prove decise da me; il codice l'hanno scritto assistenti AI.
-
-[LinkedIn](https://www.linkedin.com/in/riccardocapanna/)

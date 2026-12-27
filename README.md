@@ -29,5 +29,3 @@ The AI answers, the orders in the analyses and the Klaviyo emails are real; the 
 3. **Limits are written down,** in every project.
 
 I set the rules and the tests; AI assistants wrote the code.
-
-[LinkedIn](https://www.linkedin.com/in/riccardocapanna/)
