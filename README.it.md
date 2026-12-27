@@ -6,16 +6,16 @@ Studente di Digital Marketing (24ORE Business School, laurea a maggio 2027). Lav
 
 | Quando | Progetto | A cosa serve |
 | --- | --- | --- |
-| **In fiera e dopo** | **[Agenda dello stand e follow-up](https://github.com/errer441122/eventi-b2b-agenda-e-follow-up)** · Excel + HubSpot | *Il turno è cambiato: chi avviso? E dopo la fiera, chi richiama chi, ed entro quando?* Due cartelle Excel: una trova il primo turno libero, anche per chi arriva senza appuntamento; l'altra divide i contatti tra commerciali, materiali da inviare e casi da controllare, e mostra chi non ha ancora richiamato. I casi a posto passano in HubSpot: contatto, consenso, attività con la scadenza ed email con i materiali. |
+| **In fiera e dopo** | **[Agenda dello stand e follow-up](https://github.com/errer441122/eventi-b2b-agenda-e-follow-up)** · Excel + HubSpot | *Il turno è cambiato: chi avviso? E dopo la fiera, chi richiama chi, ed entro quando?* Due file Excel: uno trova il primo turno libero, anche per chi arriva senza appuntamento; l'altro divide i contatti tra commerciali, materiali da inviare e casi da controllare, e mostra chi non ha ancora richiamato. I casi a posto passano in HubSpot: contatto, consenso, attività con la scadenza ed email con i materiali. |
 | **A fine trimestre** | **[Dalla campagna all'ordine](https://github.com/errer441122/b2b-campaign-erp-reconciliation)** · [provalo](https://errer441122.github.io/b2b-campaign-erp-reconciliation/?lang=it) · Excel | *Quali ordini vengono davvero dalle campagne, e quanto è costato un cliente nuovo?* Mette insieme lead, CRM e gestionale con 8 regole fisse. I casi dubbi vanno a una persona con nome e cognome. |
 | **Quando un cliente compra meno** | **[Chi chiamare questa settimana](https://github.com/errer441122/digital-campaign-performance-dashboard)** · [provalo](https://errer441122.github.io/digital-campaign-performance-dashboard/call.html?lang=it) · browser | *Ordina ancora, ma meno: chi se ne accorge?* Dagli ordini del gestionale: chi chiamare per ogni commerciale, quanto manca, che cosa ha smesso di comprare. |
 | **Quando il cliente chiede all'AI** | **[AI Visibility Audit](https://github.com/errer441122/ai-visibility-audit-geo)** · [provalo](https://errer441122.github.io/ai-visibility-audit-geo/?lang=it) · Python | *Quali marchi nomina l'AI, e da quali pagine li prende?* Conta i nomi, apre le pagine citate e indica al massimo tre cose da sistemare questa settimana. |
-| **Prima di accendere le email** | **[Klaviyo Lifecycle Lab](https://github.com/errer441122/klaviyo-lifecycle-lab)** · [provalo](https://errer441122.github.io/klaviyo-lifecycle-lab/?lang=it) · Python | *Quali email non arriveranno mai?* È e-commerce e non B2B, ma le email sono partite davvero: tre, a un solo iscritto di prova. Una è stata scartata senza avviso, e ora lo strumento trova prima quelle che andranno perse. |
+| **Prima di accendere le email** | **[Klaviyo Lifecycle Lab](https://github.com/errer441122/klaviyo-lifecycle-lab)** · [provalo](https://errer441122.github.io/klaviyo-lifecycle-lab/?lang=it) · Python | *Quali email non arriveranno mai?* È e-commerce e non B2B, ma le email sono partite davvero: tre, a un solo iscritto di prova. Una quarta è stata scartata senza avviso, e ora lo strumento trova prima quelle che andranno perse. |
 
 ## Cosa ho misurato
 
 - **[16 risposte vere dell'AI](https://github.com/errer441122/ai-visibility-audit-geo/tree/main/caso-notion), con ricerca web obbligatoria:** 107 citazioni da 62 siti. Il marchio seguito è nominato in 6 delle 14 risposte la cui domanda non lo nominava.
-- **36.694 ordini veri:** il 43% dei soldi persi in un anno era di clienti che ordinavano ancora.
+- **[36.694 ordini veri](https://github.com/errer441122/digital-campaign-performance-dashboard/blob/main/analysis/crm_slowing.md) di un venditore inglese, da dati pubblici:** il 43% dei soldi persi in un anno era di clienti che ordinavano ancora.
 
 ## Cosa è vero e cosa no
 
@@ -24,7 +24,7 @@ Le risposte dell'AI, gli ordini delle analisi e le email di Klaviyo sono veri; i
 ## Come lavoro
 
 1. **Prima le regole fisse.** L'AI serve solo dove una regola non basta.
-2. **Decide una persona.** Niente parte da solo verso un cliente.
+2. **Decide una persona.** Niente arriva a un cliente se una persona non dà il via.
 3. **I limiti sono scritti,** in ogni progetto.
 
 Regole e prove decise da me; il codice l'hanno scritto assistenti AI.

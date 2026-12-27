@@ -10,12 +10,12 @@ Digital Marketing student (24ORE Business School, graduating May 2027). I work o
 | **At quarter end** | **[From campaign to order](https://github.com/errer441122/b2b-campaign-erp-reconciliation)** · [try it](https://errer441122.github.io/b2b-campaign-erp-reconciliation/?lang=en) · Excel | *Which orders really came from campaigns, and what did a new customer cost?* It matches leads, CRM and ERP orders with 8 fixed rules. Doubtful cases go to a named person. |
 | **When a customer buys less** | **[Who to call this week](https://github.com/errer441122/digital-campaign-performance-dashboard)** · [try it](https://errer441122.github.io/digital-campaign-performance-dashboard/call.html?lang=en) · browser | *They still order, but less: who notices?* From the orders of the ERP: who to call for each salesperson, how much is missing, what they stopped buying. |
 | **When buyers ask AI** | **[AI Visibility Audit](https://github.com/errer441122/ai-visibility-audit-geo)** · [try it](https://errer441122.github.io/ai-visibility-audit-geo/?lang=en) · Python | *Which brands does AI name, and which pages does it take them from?* It counts the names, opens the cited pages and lists at most three things to fix this week. |
-| **Before switching emails on** | **[Klaviyo Lifecycle Lab](https://github.com/errer441122/klaviyo-lifecycle-lab)** · [try it](https://errer441122.github.io/klaviyo-lifecycle-lab/?lang=en) · Python | *Which of your emails will never arrive?* It is e-commerce, not B2B, but its emails really went out: three, to a single test subscriber. One was dropped without a warning, so the tool now finds the lost ones beforehand. |
+| **Before switching emails on** | **[Klaviyo Lifecycle Lab](https://github.com/errer441122/klaviyo-lifecycle-lab)** · [try it](https://errer441122.github.io/klaviyo-lifecycle-lab/?lang=en) · Python | *Which of your emails will never arrive?* It is e-commerce, not B2B, but its emails really went out: three, to a single test subscriber. A fourth was dropped without a warning, so the tool now finds the lost ones beforehand. |
 
 ## What I measured
 
 - **[16 real AI answers](https://github.com/errer441122/ai-visibility-audit-geo/tree/main/caso-notion), with web search required:** 107 citations from 62 sites. The tracked brand is named in 6 of the 14 answers whose question did not name it.
-- **36,694 real orders:** 43% of the money lost in a year was from customers who still ordered.
+- **[36,694 real orders](https://github.com/errer441122/digital-campaign-performance-dashboard/blob/main/analysis/crm_slowing.md) of a UK seller, from public data:** 43% of the money lost in a year was from customers who still ordered.
 
 ## What is real and what is not
 
@@ -24,7 +24,7 @@ The AI answers, the orders in the analyses and the Klaviyo emails are real; the 
 ## How I work
 
 1. **Fixed rules first.** AI only comes in where a rule is not enough.
-2. **A person decides.** Nothing goes to a customer by itself.
+2. **A person decides.** Nothing reaches a customer unless a person starts it.
 3. **Limits are written down,** in every project.
 
 I set the rules and the tests; AI assistants wrote the code.
