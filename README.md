@@ -30,4 +30,4 @@ The AI answers, the orders in the analyses and the Klaviyo emails are real; the 
 
 I set the rules and the tests; AI assistants wrote the code.
 
-[LinkedIn](https://www.linkedin.com/in/riccardo-capanna-039a43415/)
+[LinkedIn](https://www.linkedin.com/in/riccardocapanna/)

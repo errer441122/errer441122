@@ -30,4 +30,4 @@ Le risposte dell'AI, gli ordini delle analisi e le email di Klaviyo sono veri; i
 
 Regole e prove decise da me; il codice l'hanno scritto assistenti AI.
 
-[LinkedIn](https://www.linkedin.com/in/riccardo-capanna-039a43415/)
+[LinkedIn](https://www.linkedin.com/in/riccardocapanna/)
