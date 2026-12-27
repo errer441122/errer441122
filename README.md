@@ -10,15 +10,16 @@ Digital Marketing student (24ORE Business School, graduating May 2027). I work o
 | **At quarter end** | **[From campaign to order](https://github.com/errer441122/b2b-campaign-erp-reconciliation)** · [try it](https://errer441122.github.io/b2b-campaign-erp-reconciliation/?lang=en) · Excel | *Which orders really came from campaigns, and what did a new customer cost?* It matches leads, CRM and ERP orders with 8 fixed rules. Doubtful cases go to a named person. |
 | **When a customer buys less** | **[Who to call this week](https://github.com/errer441122/digital-campaign-performance-dashboard)** · [try it](https://errer441122.github.io/digital-campaign-performance-dashboard/call.html?lang=en) · browser | *They still order, but less: who notices?* From the orders of the ERP: who to call for each salesperson, how much is missing, what they stopped buying. |
 | **When buyers ask AI** | **[AI Visibility Audit](https://github.com/errer441122/ai-visibility-audit-geo)** · [try it](https://errer441122.github.io/ai-visibility-audit-geo/?lang=en) · Python | *Which brands does AI name, and which pages does it take them from?* It counts the names, opens the cited pages and lists at most three things to fix this week. |
+| **Before switching emails on** | **[Klaviyo Lifecycle Lab](https://github.com/errer441122/klaviyo-lifecycle-lab)** · [try it](https://errer441122.github.io/klaviyo-lifecycle-lab/?lang=en) · Python | *Which of your emails will never arrive?* It is e-commerce, not B2B, but it is the only project here whose emails really went out: three, to a single test subscriber. One was dropped without a warning, so the tool now finds the lost ones beforehand. |
 
 ## What I measured
 
-- **16 real AI answers, with web search required:** 107 citations from 62 sites. The tracked brand is named in 6 of the 14 answers whose question did not name it.
+- **[16 real AI answers](https://github.com/errer441122/ai-visibility-audit-geo/tree/main/caso-notion), with web search required:** 107 citations from 62 sites. The tracked brand is named in 6 of the 14 answers whose question did not name it.
 - **36,694 real orders:** 43% of the money lost in a year was from customers who still ordered.
 
 ## What is real and what is not
 
-The AI answers and the orders in the analyses are real. The contacts, leads and orders in the Excel workbooks and in the example companies are invented, and every page says so. No company uses these projects yet.
+The AI answers, the orders in the analyses and the Klaviyo emails are real; the shop that sent them is a test shop. The contacts, leads and orders in the Excel workbooks and in the example companies are invented, and every page says so. No company uses these projects yet.
 
 ## How I work
 
