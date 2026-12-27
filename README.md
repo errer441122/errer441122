@@ -2,11 +2,11 @@
 
 # Riccardo Capanna
 
-Digital Marketing student (24ORE Business School, graduating May 2027). I work on the jobs that get lost between marketing, sales and the ERP: half-complete requests, trade shows, campaigns, customers who buy less, and what AI says about a brand.
+Digital Marketing student (24ORE Business School, graduating May 2027). I work on the jobs that get lost between marketing, sales and the ERP: incomplete requests, trade shows, campaigns, customers who buy less, and what AI says about a brand.
 
 | When | Project | What it is for |
 | --- | --- | --- |
-| **When a request comes in** | **[Complete requests](https://github.com/errer441122/ai-inbound-lead-router)** · [try it](https://errer441122.github.io/ai-inbound-lead-router/?lang=en) · n8n + HubSpot + AI | *A customer asks for a price without saying how much, where and by when: who asks them?* AI copies the details that are there; rules pick the office and write the email that asks for the rest. A colleague sends it, and the request stays open until everything is in. |
+| **When a request comes in** | **[Complete requests](https://github.com/errer441122/ai-inbound-lead-router)** · [try it](https://errer441122.github.io/ai-inbound-lead-router/?lang=en) · n8n + HubSpot + AI | *A customer asks for a price without saying how many, where or by when: who asks for the missing details?* AI copies the details that are there; rules pick the office and write the email that asks for the others. A colleague sends it, and the request stays open until everything is in. |
 | **During and after a trade show** | **[Stand agenda and follow-up](https://github.com/errer441122/eventi-b2b-agenda-e-follow-up)** · Excel + HubSpot | *The shift changed: who do I tell? And after the show, who calls whom, and by when?* Two Excel workbooks: one finds the first free slot, also for people without an appointment; the other splits contacts between sales, materials to send and cases to check, and shows who has not called back yet. The cleared cases go into HubSpot: contact, consent, a task with its deadline, and the email with the materials. |
 | **At quarter end** | **[From campaign to order](https://github.com/errer441122/b2b-campaign-erp-reconciliation)** · [try it](https://errer441122.github.io/b2b-campaign-erp-reconciliation/?lang=en) · Excel | *Which orders really came from campaigns, and what did a new customer cost?* It matches leads, CRM and ERP orders with 8 fixed rules. Doubtful cases go to a named person. |
 | **When a customer buys less** | **[Who to call this week](https://github.com/errer441122/digital-campaign-performance-dashboard)** · [try it](https://errer441122.github.io/digital-campaign-performance-dashboard/call.html?lang=en) · browser | *They still order, but less: who notices?* From the orders of the ERP: who to call for each salesperson, how much is missing, what they stopped buying. |
@@ -20,7 +20,7 @@ Digital Marketing student (24ORE Business School, graduating May 2027). I work o
 
 ## What is real and what is not
 
-The AI answers, the orders in the analyses and the Klaviyo emails are real; the shop that sent them is a test shop. The HubSpot run was real too, on a free account: made-up contacts, and two emails sent only to me. The messages in Complete requests are invented, but a real AI model reads them. The contacts, leads and orders in the Excel workbooks and in the example companies are invented, and every page says so. No company uses these projects yet.
+The AI answers, the orders in the analyses and the Klaviyo emails are real; the shop that sent them is a test shop. The trade-show follow-up was also run for real in HubSpot, on a free account: made-up contacts, and two emails sent only to me. In Complete requests the AI that reads is real, while the messages, HubSpot and the mailbox are simulated. The contacts, leads and orders in the Excel workbooks and in the example companies are invented, and every page says so. No company uses these projects yet.
 
 ## How I work
 
